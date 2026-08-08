@@ -1,0 +1,47 @@
+.summary {
+  text-align: center;
+  padding: var(--space-6) var(--space-5);
+}
+
+.phase {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-2);
+}
+
+.meta {
+  color: var(--color-text-secondary);
+  margin: 0 0 var(--space-5);
+}
+
+.dates {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-7);
+  margin: 0;
+}
+
+.dateItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.dateLabel {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+.dateValue {
+  margin: 0;
+  color: var(--color-accent-silver);
+}
+
+@media (max-width: 480px) {
+  .dates {
+    gap: var(--space-5);
+  }
+}

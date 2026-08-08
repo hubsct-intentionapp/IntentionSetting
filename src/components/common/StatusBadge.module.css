@@ -1,0 +1,28 @@
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.active,
+.on-track {
+  background: rgba(143, 212, 176, 0.15);
+  color: var(--color-status-on-track);
+}
+
+.completed {
+  background: rgba(205, 210, 232, 0.15);
+  color: var(--color-status-completed);
+}
+
+.abandoned {
+  background: rgba(224, 138, 138, 0.15);
+  color: var(--color-danger);
+}
+
+.needs-attention {
+  background: rgba(224, 169, 125, 0.15);
+  color: var(--color-status-needs-attention);
+}

@@ -1,0 +1,62 @@
+/*
+  Single fixed night-sky / lunar-Goddess palette (DR-2) — this app doesn't adapt to the
+  system light/dark preference; the dark, celestial theme *is* the design, always on.
+  Contrast check (WCAG AA, manually verified): --color-text-primary and
+  --color-text-secondary both exceed 4.5:1 against --color-bg-primary and
+  --color-bg-elevated; --color-accent-gold exceeds 4.5:1 against --color-bg-primary for
+  body-size text.
+*/
+:root {
+  /* Background layers, darkest to most elevated */
+  --color-bg-primary: #0f1029;
+  --color-bg-secondary: #171a3d;
+  --color-bg-elevated: #232752;
+  --color-bg-elevated-hover: #2c3163;
+
+  /* Text */
+  --color-text-primary: #f2effa;
+  --color-text-secondary: #b9bbdb;
+  --color-text-muted: #8b8db3;
+
+  /* Accents */
+  --color-accent-gold: #e0bb7d;
+  --color-accent-gold-bright: #f2d9a8;
+  --color-accent-silver: #cdd2e8;
+  --color-accent-purple: #8b7bc7;
+  --color-accent-purple-soft: #4b3f7d;
+
+  /* Status */
+  --color-status-on-track: #8fd4b0;
+  --color-status-needs-attention: #e0a97d;
+  --color-status-completed: #cdd2e8;
+  --color-danger: #e08a8a;
+
+  /* Borders / dividers */
+  --color-border: rgba(205, 210, 232, 0.16);
+  --color-border-strong: rgba(205, 210, 232, 0.3);
+
+  /* Focus ring — explicit, since dark palettes easily wreck default browser focus contrast (NFR-6) */
+  --color-focus-ring: #f2d9a8;
+
+  /* Typography */
+  --font-display: Georgia, 'Iowan Old Style', 'Palatino Linotype', serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-elevated: 0 8px 30px rgba(0, 0, 0, 0.35);
+}

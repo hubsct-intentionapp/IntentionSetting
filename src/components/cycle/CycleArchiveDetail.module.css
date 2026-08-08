@@ -1,0 +1,68 @@
+.detail {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+
+.moonName {
+  font-size: 1.3rem;
+  color: var(--color-accent-gold-bright);
+  margin: 0 0 var(--space-1);
+}
+
+.dates {
+  color: var(--color-text-secondary);
+  margin: 0 0 var(--space-4);
+}
+
+.sectionHeading {
+  font-size: 1rem;
+  color: var(--color-text-primary);
+  margin: var(--space-4) 0 var(--space-2);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-3) 0;
+}
+
+.itemHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.itemTitle {
+  margin: 0;
+  font-weight: 500;
+}
+
+.itemDate {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.related {
+  font-size: 0.85rem;
+  color: var(--color-accent-silver);
+  margin: var(--space-1) 0;
+}
+
+.itemBody {
+  margin: var(--space-1) 0 0;
+  color: var(--color-text-secondary);
+  white-space: pre-wrap;
+}
+
+.empty {
+  color: var(--color-text-muted);
+  font-style: italic;
+}

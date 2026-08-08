@@ -1,0 +1,19 @@
+.illustration {
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 0 24px rgba(224, 187, 125, 0.25));
+}
+
+.shadow {
+  fill: var(--color-bg-elevated);
+}
+
+.lit {
+  fill: var(--color-accent-gold);
+}
+
+.outline {
+  fill: none;
+  stroke: var(--color-accent-purple-soft);
+  stroke-width: 1;
+}

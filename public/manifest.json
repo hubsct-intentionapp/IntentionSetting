@@ -1,0 +1,16 @@
+{
+  "name": "Moon Cycle Intentions",
+  "short_name": "Moon Intentions",
+  "description": "Set and track intentions over each new moon cycle.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1029",
+  "theme_color": "#0f1029",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

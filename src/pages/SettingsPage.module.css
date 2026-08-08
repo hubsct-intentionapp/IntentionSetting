@@ -1,0 +1,29 @@
+.section {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  margin-bottom: var(--space-5);
+}
+
+.description {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-4);
+}
+
+.fileLabel {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-2);
+}
+
+.successMessage {
+  color: var(--color-status-on-track);
+  margin-top: var(--space-3);
+}
+
+.errorMessage {
+  color: var(--color-danger);
+  margin-top: var(--space-3);
+}

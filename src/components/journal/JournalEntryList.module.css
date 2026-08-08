@@ -1,0 +1,10 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.empty {
+  color: var(--color-text-muted);
+  font-style: italic;
+}

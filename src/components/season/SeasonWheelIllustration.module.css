@@ -1,0 +1,29 @@
+.illustration {
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 0 24px rgba(139, 123, 199, 0.25));
+}
+
+.wedge {
+  fill: var(--color-bg-elevated);
+  stroke: var(--color-bg-primary);
+  stroke-width: 0.5;
+}
+
+.wedgeActive {
+  fill: var(--color-accent-gold);
+  stroke: var(--color-bg-primary);
+  stroke-width: 0.5;
+}
+
+.outline {
+  fill: none;
+  stroke: var(--color-accent-purple-soft);
+  stroke-width: 1;
+}
+
+.hub {
+  fill: var(--color-bg-primary);
+  stroke: var(--color-accent-purple-soft);
+  stroke-width: 1;
+}
