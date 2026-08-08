@@ -27,3 +27,20 @@
   color: var(--color-danger);
   margin-top: var(--space-3);
 }
+
+.supportLink {
+  display: inline-block;
+  color: var(--color-accent-gold);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.supportLink:hover {
+  color: var(--color-accent-gold-bright);
+}
+
+.supportLink:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}

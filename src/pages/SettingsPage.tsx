@@ -72,6 +72,17 @@ export function SettingsPage() {
         )}
       </section>
 
+      <section className={styles.section} aria-labelledby="support-heading">
+        <h3 id="support-heading">Support this app</h3>
+        <p className={styles.description}>
+          Moon Cycle Intentions is free, with no ads and no tracking. If it's become part of your practice, a small
+          tip helps keep it running.
+        </p>
+        <a className={styles.supportLink} href="https://ko-fi.com/teresahy" target="_blank" rel="noopener noreferrer">
+          Support on Ko-fi
+        </a>
+      </section>
+
       <ConfirmDialog
         open={pendingFile !== null}
         title="Replace all data on this device?"
